@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#090a12">
+  <title>SOLO+</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div>
+        <div class="brand">SOLO<span>+</span></div>
+        <div class="tagline">Твой дневник. Без лишнего.</div>
+      </div>
+      <button class="avatar" aria-label="Профиль" data-go="profile">S</button>
+    </header>
+
+    <main id="screen" class="screen" aria-live="polite"></main>
+
+    <nav class="bottom-nav" aria-label="Основная навигация">
+      <button class="nav-item active" data-go="home"><span>⌂</span><small>Главная</small></button>
+      <button class="nav-item" data-go="grades"><span>✦</span><small>Оценки</small></button>
+      <button class="nav-item" data-go="schedule"><span>▦</span><small>Расписание</small></button>
+      <button class="nav-item" data-go="homework"><span>▤</span><small>Задания</small></button>
+      <button class="nav-item" data-go="profile"><span>◉</span><small>Профиль</small></button>
+    </nav>
+  </div>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+{
+  "appId": "ru.soloplus.app",
+  "appName": "SOLO+",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
